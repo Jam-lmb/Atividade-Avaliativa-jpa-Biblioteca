@@ -1,0 +1,6 @@
+br\com\biblioteca\ProjectName.class
+br\com\biblioteca\util\JPAutil.class
+br\com\biblioteca\model\Emprestimo.class
+br\com\biblioteca\model\Publicacao.class
+br\com\biblioteca\model\Aluno.class
+br\com\biblioteca\dao\Emprestimodao.class
